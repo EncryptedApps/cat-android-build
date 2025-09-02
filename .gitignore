@@ -1,0 +1,36 @@
+# --- Unity project junk (на случай, если когда-то положишь сюда проект) ---
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+UserSettings/
+Build/
+Builds/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Burst debug info (не шипуем)
+*_BurstDebugInformation_DoNotShip/
+**/*BurstDebugInformation_DoNotShip*/
+
+# Подпись (секреты — никогда не коммитим)
+*.keystore
+*.jks
+user.keystore
+
+# APK/AAB храним в репозитории через Git LFS — поэтому НЕ игнорируем их.
+# (Если захочешь не хранить – тогда раскомментируй строки ниже)
+# *.apk
+# *.aab
